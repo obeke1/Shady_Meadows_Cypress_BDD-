@@ -33,7 +33,7 @@
     "@cypress/xpath": "^2.0.3",
     "@eslint/compat": "^1.4.0",
     "@eslint/eslintrc": "^3.3.3",
-    "@eslint/js": "^9.33.0",
+    "@eslint/js": "^10.0.1",
     "@faker-js/faker": "^10.3.0",
     "allure-commandline": "^2.36.0",
     "allure-cypress": "^3.4.5",
